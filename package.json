@@ -1,6 +1,6 @@
 {
   "name": "@feelai/stream",
-  "version": "1.0.0",
+  "version": "1.0.5",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/myfeelai/stream.git"
@@ -21,10 +21,6 @@
   },
   "devDependencies": {
     "typed-emitter": "^2.1.0",
-    "typescript": "^5.9.3"
-  },
-  "dependencies": {
-    "events": "^3.3.0",
-    "typebox": "^1.0.77"
+    "typescript": "^6.0.2"
   }
 }
